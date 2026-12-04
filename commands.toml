@@ -1,0 +1,11 @@
+# 命令总表。每条命令使用一个 [[command]] 表。
+#
+# 字段说明：
+#   code   命令字，例如 G0。开放取值，字符串。
+#   status 命令状态，有限取值：retained（保留）、modified（修改）、unused（未采用）。
+#   spec   命令文档的相对路径。
+#   parser Parser 中对应代码的文件路径与函数名，未采用命令为空。
+#   cases  一致性用例的相对路径列表。
+#   note   补充说明。status 为 unused 时必须写明原因。
+
+schema_version = 1
