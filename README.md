@@ -4,20 +4,20 @@
 
 ## 目录
 
-- `commands.toml`：命令总表，记录每条命令的状态、文档、Parser 引用与用例。
-- `spec/00-overview.md`：总则，包含坐标与轴、单位、字格式、行号与注释、模态状态、错误应答。
+- `spec/00-overview.md`：总则，包含程序结构、坐标与轴、单位、字格式、行号与注释、模态状态、错误应答。
+- `spec/commands-index.md`：命令总表，命令的唯一登记处。
 - `spec/commands/`：命令文档，一个命令一个文件，模板为 `TEMPLATE.md`。
 - `parser/`：下位机 Parser 源码或快照。
 - `conformance/`：一致性用例。
-- `reference/linuxcnc/`：LinuxCNC 参考文档的来源说明。
+- `reference/linuxcnc/`：LinuxCNC 参考文档。
 - `tools/`：检查脚本。
 
 ## 阅读顺序
 
 1. `spec/00-overview.md`
-2. `commands.toml`
+2. `spec/commands-index.md`
 3. `spec/commands/` 中的各命令文档
 
 ## 当前状态
 
-仓库刚完成初始化。命令范围、兼容层位置、Parser 来源方式尚未确定。
+仓库刚完成初始化。命令范围已确定，兼容层位置与 Parser 来源方式尚未确定。
