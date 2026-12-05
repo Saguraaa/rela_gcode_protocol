@@ -8,7 +8,6 @@
 | G1          | G1     | 直线进给移动      | [G1 文档](./commands/g1.md)       | 待填        |
 | G2          | G2     | 顺时针圆弧进给     | [G2 文档](./commands/g2.md)       | 待填        |
 | G3          | G3     | 逆时针圆弧进给     | [G3 文档](./commands/g3.md)       | 待填        |
-| G4          | G4     | 暂停等待        | [G4 文档](./commands/g4.md)       | 待填        |
 | G17         | G17    | XY 平面选择     | [G17 文档](./commands/g17.md)     | 待填        |
 | G21         | G21    | 公制单位（毫米）    | [G21 文档](./commands/g21.md)     | 待填        |
 | G40         | G40    | 取消刀具补偿      | [G40 文档](./commands/g40.md)     | 待填        |
