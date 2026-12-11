@@ -1,12 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="40" height="140" xmlns="http://www.w3.org/2000/svg">
-<rect width="40" height="140" fill="white"/>
-<g transform="translate(-80.0, 20.0) scale(2, 2)">
-<circle cx="0" cy="0" r="1.5" fill="red"/>
-<line x1="0" y1="0" x2="50.0" y2="0.0" stroke="blue" stroke-width="1"/>
-<circle cx="50.0" cy="0.0" r="1.5" fill="green"/>
-<circle cx="50.0" cy="0.0" r="1.5" fill="red"/>
-<line x1="50.0" y1="0.0" x2="50.0" y2="50.0" stroke="blue" stroke-width="1"/>
-<circle cx="50.0" cy="50.0" r="1.5" fill="green"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 54 54" width="640" height="400" fill="none" stroke-width="0.35">
+<title>g64-blend-path.ngc · RELA XY</title>
+<path d="M 0 0 L 0 0" stroke="#23824e" stroke-dasharray="1 0.6" />
+<path d="M 0 0 L 50 0" stroke="#b83236" />
+<path d="M 50 0 L 50 50" stroke="#b83236" />
 </svg>
